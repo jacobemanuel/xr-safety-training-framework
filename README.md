@@ -2,7 +2,9 @@
 
 # XR safety training for industry
 
-My master's thesis at Gdańsk University of Technology, 2024: a framework for designing VR safety training for industrial plants and rolling it out in a company. It grew out of my work on the Linde Virtual Academy at Linde Engineering and won the faculty's award for the best master's thesis of 2024.
+My master's thesis at Gdańsk University of Technology, 2024: a framework for designing VR safety training for industrial plants and rolling it out in a company. It grew out of my work on the Linde Virtual Academy at Linde Engineering and won the [faculty's award for the best master's thesis of 2024](https://majewski.studio/assets/award-2024.pdf).
+
+[See this project on majewski.studio](https://majewski.studio/#p8)
 
 **[Open the 3-page portfolio (PDF)](https://majewski.studio/assets/xr-training-portfolio.pdf)** with the timeline, the survey numbers and the photos from ACHEMA.
 
@@ -60,7 +62,7 @@ It joins established learning theory with what the interviews and my own work sh
 
 ## What came out of it
 
-The main conclusion: VR works best as part of an existing training programme, next to classroom and on-site training, especially where real practice is dangerous or expensive.
+The main conclusion is that VR works best as part of an existing training programme, next to classroom and on-site training, especially where real practice is dangerous or expensive.
 
 In June 2024 I represented the academy at ACHEMA in Frankfurt, the main trade fair of the process industries. There I gave Saudi Arabia's Deputy Minister of Industry and Mineral Resources a one-to-one presentation of one of the trainings (the photo at the top) and presented the whole concept to the company's CEO. [Arab News reported](https://www.arabnews.com/node/2530456) the deputy minister's meetings at ACHEMA, with Linde among the companies. I defended the thesis in October 2024 and graduated with distinction. In March 2025 the Faculty of Management and Economics gave it the award for the best master's thesis of 2024 ([listed on the university's website](https://zie.pg.edu.pl/aktualnosci/2025-03/za-nami-uroczyste-posiedzenie-senatu-pg-z-okazji-promocji-akademickich) under Dyplom Roku).
 
@@ -73,6 +75,6 @@ In June 2024 I represented the academy at ACHEMA in Frankfurt, the main trade fa
 - [Automotive content pipeline](https://github.com/jacobemanuel/automotive-content-pipeline-portfolio): the same CAD-to-real-time problem two years later, for car interiors.
 - [Gaussian Splatting on Apple Vision Pro](https://github.com/jacobemanuel/gaussian-splatting-vision-pro): research on real-time 3D for standalone headsets at TUM.
 
-The thesis itself isn't published here, and the names of the people I interviewed are left out. The plant scene belongs to the Linde Virtual Academy.
+The thesis itself and the survey data aren't published here, and the names of the people I interviewed are left out. The plant scene belongs to the Linde Virtual Academy.
 
 © 2026 Jakub Majewski. Text: all rights reserved.
